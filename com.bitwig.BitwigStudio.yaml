@@ -90,8 +90,8 @@ modules:
       - install -d /app/lib/i386-linux-gnu/GL
     sources:
       - type: file
-        url: 'https://downloads.bitwig.com/flathub/BitwigStudio-6.1.7.zip'
-        sha512: 3229b4240b3d8bcea6815b000923c9bb708d321c7328d378388615c8f6112a04d29b8c8bef9b1da238abaea06be86d9ae7a19d5f22369b1d5a946ccdd558d98a
+        url: 'https://downloads.bitwig.com/flathub/BitwigStudio-6.1.10.zip'
+        sha512: c5725a5d33dada81abd69eb26279527a2868c64b44e6e973c20d3c41712482354eb6d8b28611e61643d510198b21eeab9aaf8d40d3cde27ea2f0cc165760cba5
         dest-filename : BitwigStudio.zip
         only-arches:
           - x86_64
